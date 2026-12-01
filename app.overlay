@@ -1,0 +1,7 @@
+/* Tell Zephyr where the IR sensor OUT wire is connected: GPIO 4.
+ * GPIO_ACTIVE_LOW means "pin reads 0 volts" is treated as "1 = obstacle". */
+/ {
+	zephyr,user {
+		ir-gpios = <&gpio0 4 GPIO_ACTIVE_LOW>;
+	};
+};
